@@ -1,0 +1,354 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1220px;
+    margin: 0 auto;
+}
+.ota{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hh{
+    padding: 20px 0;
+}
+.hh{
+    background-color: blueviolet;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+}
+.btn{
+    border: 3px solid orangered;
+    background-color: blueviolet;
+    padding: 8px 16px;
+    border-radius: 20px;
+    color: white;
+    font-weight: 700;
+}
+.ota2 h1{
+    color: white;
+    font-size: 60px;
+    width: 665px;
+}
+.ota2{
+    width: 665px;
+}
+.ota2 p{
+    width: 500px;
+    color: white;
+    padding: 20px 0;
+}
+.co{
+    background-color: blueviolet;
+}
+.co .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.ota2 button{
+    border: 3px solid orangered;
+    background-color: orangered;
+    padding: 8px 16px;
+    border-radius: 20px;
+    color: white;
+    font-weight: 700;
+}
+.nega h2{
+text-align: center;
+font-size: 40px;
+}
+.nega{
+    padding: 30px 0;
+}
+.ota-card{
+width: 312px;
+}
+.ota-card img{
+padding: 20px 40px;
+}
+.ota-card h3{
+    font-size: 20px;
+    padding: 10px 0;
+}
+.ota-card p{
+    line-height: 30px;
+}
+.o{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+.blo{
+width: 500px;
+}
+.blo h2{
+    padding: 10px 0;
+    font-size: 30px;
+    font-weight: 600;
+    color: white;
+}
+.uu{
+    background-color: blueviolet;
+}
+.blo p{
+    padding: 10px 0 30px;
+    line-height: 23px;
+    font-size: 20px;
+    color: white;
+}
+.ota3{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 0;
+}
+.con h2{
+    text-align: center;
+    font-size: 30px;
+    padding: 30px 0;
+}
+.ota4{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 40px;
+}
+.card{
+    width: 368px;
+    background-color: beige;
+}
+.card h3{
+    font-weight: 600;
+    width: 330px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+.card p{
+    color: gray;
+    width: 340px;
+    margin: 0 auto;
+    padding: 10px 0;
+}
+.hkk button{
+border: 3px solid orangered;
+    background-color: orangered;
+    padding: 8px 16px;
+    border-radius: 20px;
+    color: white;
+    font-weight: 700;
+    margin-left: -110px;
+}
+.hkk input{
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 300px;
+    height: 43px;
+    padding: 0 10px;
+}
+.yeee h2{
+    text-align: center;
+    font-size: 40px;
+    color: white;
+}
+.jj{
+    background-color: blueviolet;
+}
+.yeee p{
+    text-align: center;
+    font-size: 25px;
+    padding: 10px 0;
+    color: white;
+}
+.jj .container{
+    padding: 100px 0;
+}
+.yeee{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.hk{
+   padding: 10px 0;
+}
+.fg{
+    width: 120px;
+
+}
+.fg h2{
+    font-weight: 800;
+    color: white;
+    padding: 0 0 10px;
+    font-size: 18px;
+}
+.uuu{
+    background: linear-gradient(227.07deg, #4E0062 0.43%, #220076 99.56%);
+}
+.fg p{
+    color: rgb(156, 154, 154);
+    line-height: 40px;
+}
+.uuu .container{
+    padding: 60px;
+}
+.ota5{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.icons{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+.icon a{
+color: white;
+}
+.icon{
+    color: white;
+    width: 50px;
+    height: 50px;
+    border: 3px solid white;
+    border-radius: 50%;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.icon:hover{
+    transform: scale(1.1);
+}
+.manu-btn{
+    background-color: inherit;
+    color: white;
+    border: none;
+    font-size: 20px;
+    display: none;
+}
+.ota7{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+.ota7 p{
+    color: white;
+}
+.hkk{
+    display: flex;
+    align-items: center;
+}
+
+
+
+
+
+
+@media(max-width:768px){
+    nav{
+        display: none;
+    }
+    .manu-btn{
+        display: block;
+    }
+    .btn{
+        display: none;
+    }
+    .co .container{
+        flex-direction: column;
+    }
+    .co .container img{
+        width: 90%;
+    }
+    .o{
+        flex-direction: column;
+    }
+    .ota-card{
+        width: 90%;
+    }
+    .ota3{
+        flex-direction: column;
+    }
+    .ota3 .img{
+        width: 90%;
+    }
+    .ota4{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .yeee h2{
+        font-size: 30px;
+    }
+    .yeee{
+        width: 90%;
+    }
+    .yeee p{
+        font-size: 18px;
+    }
+    .ota5{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+    hr{
+        width: 90%;
+    }
+    h1{
+        font-size: 30px;
+    }
+    .ota2{
+        width: 90%;
+    }
+    .ota-card{
+        width: 300px;
+    }
+    .ota2 h1{
+        width: 60%;
+    }
+    .nega .container h2{
+        width: 60%;
+    }
+    .ota2 p{
+        width: 300px;
+    }
+    .blo p{
+        width: 300px;
+
+    }
+   .hh{
+    padding: 20px;
+    }
+    .blo h2{
+        width: 300px;
+    }
+    .hkk{
+        width: 70%;
+        margin: 0 0;
+    }
+    .hkk input{
+        width: 300px;
+    }
+    .blo{
+        width: 90%;
+    }
+    .ota2 h1{
+        width: 300px;
+        font-size: 30px;
+    }
+
+}
